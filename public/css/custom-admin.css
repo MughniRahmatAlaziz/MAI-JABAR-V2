@@ -1,0 +1,48 @@
+/* public/css/custom-admin.css */
+
+/* PENTING: Kadang kamu butuh !important untuk menimpa style bawaan Filament */
+
+/* Ganti warna background utama halaman */
+body.fi-body {
+    background-color: #e6f3ff !important; /* Warna abu-abu terang */
+}
+
+/* Kustomisasi Sidebar */
+.fi-sidebar {
+    background-color: #ffffff !important; /* Warna biru navy gelap */
+}
+
+/* Warna teks & ikon di sidebar */
+.fi-sidebar .fi-sidebar-item a span,
+.fi-sidebar .fi-sidebar-item a svg {
+    color: #3e7dcb !important;
+}
+
+/* Warna sidebar item saat aktif atau di-hover */
+.fi-sidebar .fi-sidebar-item-active .fi-sidebar-item-button,
+.fi-sidebar .fi-sidebar-item a:hover {
+    /* color: #e2e8f0 !important; */
+    background-color: #cae2ff !important;
+    
+}
+
+/* Kustomisasi Topbar (Header) */
+.fi-topbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Kustomisasi Tombol Primary */
+.fi-btn-primary {
+    background-color: #f59e0b !important; /* Warna amber/kuning */
+    color: #ffffff !important;
+}
+.fi-btn-primary:hover {
+    background-color: #d97706 !important;
+}
+
+/* Kustomisasi Card/Widget */
+.fi-card, .fi-widget {
+    border-radius: 0.75rem !important; /* Buat sudut lebih tumpul */
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}

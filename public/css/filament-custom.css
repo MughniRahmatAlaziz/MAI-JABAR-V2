@@ -1,0 +1,28 @@
+/* Contoh 1: Mengubah semua tombol primer menjadi bulat dan gradien ungu */
+.fi-btn-primary {
+    background: linear-gradient(to right, #8B5CF6, #4F46E5) !important;
+    border-radius: 9999px !important; /* untuk membuatnya bulat penuh */
+    border: none !important;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}
+
+/* Contoh 2: Mengubah border input field */
+.fi-input {
+    border-width: 2px !important;
+    border-color: #D1D5DB !important;
+}
+
+.fi-input:focus {
+    border-color: #4F46E5 !important;
+    box-shadow: 0 0 0 2px #A5B4FC !important;
+}
+
+/* Contoh 3: Mengubah warna background header (topbar) */
+.fi-topbar {
+    background-color: #111827 !important; /* Warna abu-abu sangat gelap */
+}
+
+/* Contoh 4: Mengubah warna sidebar */
+.fi-sidebar {
+    background-color: #1f2937 !important; /* Warna abu-abu gelap */
+}
